@@ -1,0 +1,9 @@
+WEEK 2 MODEL RESULTS\n\nREGRESSION\n                  Model     MAE    RMSE     R2
+      Linear Regression 42.7941 53.8534 0.4526
+Random Forest Regressor 44.2761 54.4612 0.4402
+          KNN Regressor 42.7775 55.2037 0.4248
+Decision Tree Regressor 47.0454 59.7408 0.3264\n\nCLASSIFICATION\n                   Model  Accuracy  Precision  Recall     F1  ROC_AUC
+     Logistic Regression    0.9825     0.9861  0.9861 0.9861   0.9954
+Random Forest Classifier    0.9561     0.9589  0.9722 0.9655   0.9931
+          KNN Classifier    0.9561     0.9589  0.9722 0.9655   0.9788
+Decision Tree Classifier    0.9386     0.9577  0.9444 0.9510   0.9342\n\nBest classification model by F1: Logistic Regression\n
